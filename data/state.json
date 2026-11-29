@@ -87,6 +87,10 @@
   7090,
   7091,
   7092,
+  7095,
+  7096,
+  7098,
+  7193,
   7226
  ],
  "lions_processed": [
@@ -104,7 +108,10 @@
   "940269": {
    "no": 7050,
    "date": "2026-11-02",
-   "teams": [],
+   "teams": [
+    "PHÉNIX JSH MONTRÉAL-CENTRE",
+    "CHEVALIERS HMRPP"
+   ],
    "final": false,
    "cat": "Junior CM"
   },
@@ -137,7 +144,10 @@
   "940226": {
    "no": 7093,
    "date": "",
-   "teams": [],
+   "teams": [
+    "SPARTANS ST-LAURENT",
+    "BRAVES VALLEYFIELD"
+   ],
    "final": false,
    "cat": "Junior CM"
   },
@@ -151,28 +161,40 @@
   "940224": {
    "no": 7095,
    "date": "2026-11-24",
-   "teams": [],
-   "final": false,
+   "teams": [
+    "PANTHERS N.D.G.",
+    "BRAVES DU NORD"
+   ],
+   "final": true,
    "cat": "Junior CM"
   },
   "940223": {
    "no": 7096,
    "date": "2026-11-24",
-   "teams": [],
-   "final": false,
+   "teams": [
+    "COUGARS ST-LEONARD",
+    "DEVILS M.R.O."
+   ],
+   "final": true,
    "cat": "Junior CM"
   },
   "940222": {
    "no": 7098,
    "date": "2026-11-28",
-   "teams": [],
-   "final": false,
+   "teams": [
+    "MUSTANGS 1 VAUDREUIL-DORION",
+    "CHEVALIERS HMRPP"
+   ],
+   "final": true,
    "cat": "Junior CM"
   },
   "940233": {
    "no": 7088,
    "date": "",
-   "teams": [],
+   "teams": [
+    "ETOILES EST MONTREAL",
+    "BARONS PIERREFONDS"
+   ],
    "final": false,
    "cat": "Junior CM"
   },
@@ -427,34 +449,259 @@
    "teams": [],
    "final": false,
    "cat": "Junior CM"
+  },
+  "940122": {
+   "no": 7197,
+   "date": "2027-01-31",
+   "teams": [
+    "BRAVES DU NORD",
+    "COUGARS ST-LEONARD"
+   ],
+   "final": false,
+   "cat": "Junior CM"
+  },
+  "940123": {
+   "no": 7196,
+   "date": "2027-01-31",
+   "teams": [
+    "SPARTANS ST-LAURENT",
+    "ÉLITES EST MONTRÉAL"
+   ],
+   "final": false,
+   "cat": "Junior CM"
+  },
+  "940124": {
+   "no": 7194,
+   "date": "2027-01-30",
+   "teams": [
+    "CHEVALIERS HMRPP",
+    "DEVILS M.R.O."
+   ],
+   "final": false,
+   "cat": "Junior CM"
+  },
+  "940125": {
+   "no": 7193,
+   "date": "2026-11-05",
+   "teams": [
+    "TIGERS LMHF",
+    "MUSTANGS 1 VAUDREUIL-DORION"
+   ],
+   "final": true,
+   "cat": "Junior CM"
+  },
+  "940126": {
+   "no": 7192,
+   "date": "2027-01-30",
+   "teams": [
+    "HAWKS HRS",
+    "PATRIOTES BEAUHARNOIS / STE-MARTINE"
+   ],
+   "final": false,
+   "cat": "Junior CM"
+  },
+  "940127": {
+   "no": 7195,
+   "date": "2027-01-31",
+   "teams": [
+    "BRAVES VALLEYFIELD",
+    "CIVICS DDO"
+   ],
+   "final": false,
+   "cat": "Junior CM"
+  },
+  "940128": {
+   "no": 7191,
+   "date": "2027-01-30",
+   "teams": [
+    "PHÉNIX JSH MONTRÉAL-CENTRE",
+    "LIONS LASALLE"
+   ],
+   "final": false,
+   "cat": "Junior CM"
+  },
+  "940129": {
+   "no": 7190,
+   "date": "2027-01-29",
+   "teams": [
+    "HAWKS HRS",
+    "MUSTANGS 2 VAUDREUIL-DORION"
+   ],
+   "final": false,
+   "cat": "Junior CM"
+  },
+  "940130": {
+   "no": 7189,
+   "date": "2027-01-29",
+   "teams": [
+    "PHÉNIX JSH MONTRÉAL-CENTRE",
+    "DEVILS M.R.O."
+   ],
+   "final": false,
+   "cat": "Junior CM"
+  },
+  "940131": {
+   "no": 7188,
+   "date": "2027-01-27",
+   "teams": [
+    "CHEVALIERS HMRPP",
+    "ROYALS WEST-ISLAND"
+   ],
+   "final": false,
+   "cat": "Junior CM"
+  },
+  "940132": {
+   "no": 7187,
+   "date": "2027-01-26",
+   "teams": [
+    "PATRIOTES BEAUHARNOIS / STE-MARTINE",
+    "MUSTANGS 1 VAUDREUIL-DORION"
+   ],
+   "final": false,
+   "cat": "Junior CM"
+  },
+  "940133": {
+   "no": 7186,
+   "date": "2027-01-26",
+   "teams": [
+    "ÉLITES EST MONTRÉAL",
+    "BRAVES DU NORD"
+   ],
+   "final": false,
+   "cat": "Junior CM"
+  },
+  "940134": {
+   "no": 7185,
+   "date": "2027-01-25",
+   "teams": [
+    "COUGARS ST-LEONARD",
+    "BRAVES VALLEYFIELD"
+   ],
+   "final": false,
+   "cat": "Junior CM"
+  },
+  "940135": {
+   "no": 7183,
+   "date": "2027-01-25",
+   "teams": [
+    "TIGERS LMHF",
+    "LIONS LASALLE"
+   ],
+   "final": false,
+   "cat": "Junior CM"
+  },
+  "940136": {
+   "no": 7184,
+   "date": "2027-01-25",
+   "teams": [
+    "SPARTANS ST-LAURENT",
+    "ETOILES EST MONTREAL"
+   ],
+   "final": false,
+   "cat": "Junior CM"
+  },
+  "940137": {
+   "no": 7182,
+   "date": "2027-01-24",
+   "teams": [
+    "ETOILES EST MONTREAL",
+    "ÉLITES EST MONTRÉAL"
+   ],
+   "final": false,
+   "cat": "Junior CM"
+  },
+  "940138": {
+   "no": 7180,
+   "date": "2027-01-24",
+   "teams": [
+    "ROYALS WEST-ISLAND",
+    "PHÉNIX JSH MONTRÉAL-CENTRE"
+   ],
+   "final": false,
+   "cat": "Junior CM"
+  },
+  "940139": {
+   "no": 7181,
+   "date": "2027-01-24",
+   "teams": [
+    "DEVILS M.R.O.",
+    "HAWKS HRS"
+   ],
+   "final": false,
+   "cat": "Junior CM"
+  },
+  "940140": {
+   "no": 7179,
+   "date": "2027-01-24",
+   "teams": [
+    "SPARTANS ST-LAURENT",
+    "CIVICS DDO"
+   ],
+   "final": false,
+   "cat": "Junior CM"
+  },
+  "940141": {
+   "no": 7178,
+   "date": "2027-01-23",
+   "teams": [
+    "BRAVES DU NORD",
+    "MUSTANGS 1 VAUDREUIL-DORION"
+   ],
+   "final": false,
+   "cat": "Junior CM"
+  },
+  "940142": {
+   "no": 7177,
+   "date": "2027-01-23",
+   "teams": [
+    "BRAVES VALLEYFIELD",
+    "PATRIOTES BEAUHARNOIS / STE-MARTINE"
+   ],
+   "final": false,
+   "cat": "Junior CM"
+  },
+  "940143": {
+   "no": 7176,
+   "date": "2027-01-21",
+   "teams": [
+    "MUSTANGS 1 VAUDREUIL-DORION",
+    "PHÉNIX JSH MONTRÉAL-CENTRE"
+   ],
+   "final": false,
+   "cat": "Junior CM"
+  },
+  "940144": {
+   "no": 7174,
+   "date": "2027-01-19",
+   "teams": [
+    "COUGARS ST-LEONARD",
+    "MUSTANGS 2 VAUDREUIL-DORION"
+   ],
+   "final": false,
+   "cat": "Junior CM"
+  },
+  "940145": {
+   "no": 7175,
+   "date": "2027-01-20",
+   "teams": [
+    "DEVILS M.R.O.",
+    "ROYALS WEST-ISLAND"
+   ],
+   "final": false,
+   "cat": "Junior CM"
+  },
+  "940146": {
+   "no": 7173,
+   "date": "2027-01-19",
+   "teams": [
+    "ETOILES EST MONTREAL",
+    "BRAVES DU NORD"
+   ],
+   "final": false,
+   "cat": "Junior CM"
   }
  },
  "unscanned_ids": [
-  940122,
-  940123,
-  940124,
-  940125,
-  940126,
-  940127,
-  940128,
-  940129,
-  940130,
-  940131,
-  940132,
-  940133,
-  940134,
-  940135,
-  940136,
-  940137,
-  940138,
-  940139,
-  940140,
-  940141,
-  940142,
-  940143,
-  940144,
-  940145,
-  940146,
   940147,
   940148,
   940149,
@@ -552,5 +799,5 @@
    "note": "Per Claudio: Quinn Somers added as an assist on Oustimenko's 1:10 (3rd) goal, and Oustimenko added as an assist on Somers' 9:28 (3rd) goal. Already applied to data/ files. Do not re-apply."
   }
  ],
- "last_update": "2026-11-24"
+ "last_update": "2026-11-29"
 }
