@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Print the Spordle game ids the daily run should scan, as a JSON list.
 
-Usage: python3 tools/plan.py --today YYYY-MM-DD [--explore 25]
+Usage: python3 tools/plan.py --today YYYY-MM-DD [--explore 200]
 
 Includes: known Junior C games dated on/before today that aren't merged yet (new results, late sheets),
-Lions schedule games dated on/before today not merged yet, and up to --explore ids never looked at
+Lions schedule games dated on/before today not merged yet, and every id never looked at (up to --explore, default 200: the whole league)
 (to find games played on a rescheduled date, e.g. the missing Tigers vs Mustangs 1 game).
 """
 import argparse, csv, json, os
@@ -12,7 +12,7 @@ import argparse, csv, json, os
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = os.path.join(ROOT, 'data')
 
-ap = argparse.ArgumentParser(); ap.add_argument('--today', required=True); ap.add_argument('--explore', type=int, default=25)
+ap = argparse.ArgumentParser(); ap.add_argument('--today', required=True); ap.add_argument('--explore', type=int, default=200)
 a = ap.parse_args()
 s = json.load(open(os.path.join(D, 'state.json'), encoding='utf-8'))
 done = set(s['league_processed'])

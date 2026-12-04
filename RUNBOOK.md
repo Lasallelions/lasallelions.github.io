@@ -45,8 +45,14 @@ For every data file that changed in this run (`git diff --name-only HEAD~1 -- da
 If this step fails, the website is still updated; say so in the summary.
 
 ## 6. Report
-Send a short summary: Lions games added (score, scorers), other league games added, standings position, anything that failed or looks off.
+Send a short league-wide summary: every Junior C game added this run (date, score, goal scorers, winning goalie), with the Lions' games
+first; the top of the standings and any place changes since the last run (Lions' place always); new or updated suspensions league-wide;
+games still waiting for a score sheet; anything that failed or looks off.
 If nothing was played since the last run, say "No new games" and still publish the refreshed standings.
+
+## Coverage
+The update is league-wide: `plan.py` checks every known game dated on/before TODAY that isn't merged yet, plus every Spordle id not
+looked at yet (default `--explore 200`), so games on rescheduled dates are never missed. Don't lower `--explore`.
 
 ## Rules
 - Never edit `data/*.csv` by hand except for a correction Claudio asks for; record it in `data/state.json` `corrections`.
