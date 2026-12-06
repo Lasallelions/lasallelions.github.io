@@ -54,6 +54,9 @@ If nothing was played since the last run, say "No new games" and still publish t
 The update is league-wide: `plan.py` checks every known game dated on/before TODAY that isn't merged yet, plus every Spordle id not
 looked at yet (default `--explore 200`), so games on rescheduled dates are never missed. Don't lower `--explore`.
 
+## Fantasy tab
+`tools/build.py` also runs `tools/fantasy.py`, which writes `data/fantasy_games.csv` and `data/fantasy_totals.csv` (Yahoo default points: G 6, A 4, PPP 2; goalies W 5, GA -3, SO 5; plus/minus, shots, blocks and saves aren't on the sheets). They are datasets `fantasy` and `fgames` on the dashboard, so step 5 uploads them whenever they change. Power-play points need every Lions game's raw sheet in `data/games.json`; update.py adds new ones automatically.
+
 ## Rules
 - Never edit `data/*.csv` by hand except for a correction Claudio asks for; record it in `data/state.json` `corrections`.
 - Correction already applied: game 7075, Giacomo Mazzuca's extra assist. It's in the data; don't re-apply.

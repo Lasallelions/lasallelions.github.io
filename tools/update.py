@@ -101,7 +101,7 @@ def strength_analysis(g, us):
                 entries[tm].append([start, start + 120, True]); chances[tm] += 1
             for p in majors[tm]:
                 entries[tm].append([ts, ts + 300, False]); chances[tm] += 1
-    res = {'ppg': [], 'shg': [], 'ppga': 0, 'shga': 0}
+    res = {'ppg': [], 'shg': [], 'ppga': 0, 'shga': 0, 'ppp': []}  # ppp: every player (scorer and assists) on a power-play goal
     pshots = {(tm, secs(per, t)) for tm, per, t, pids, text in g['pens'] if text.startswith('Tir de pénalité')}
     for team, per, t, pids in sorted(g['goals'], key=lambda x: secs(x[1], x[2])):
         ts = secs(per, t); other = them if team == us else us
@@ -111,7 +111,7 @@ def strength_analysis(g, us):
         if a_other > a_own:
             rem = sorted([e for e in active(other) if e[2]], key=lambda e: e[1])
             if rem: rem[0][1] = ts
-            if team == us: res['ppg'].append(pids[0] if pids else '')
+            if team == us: res['ppg'].append(pids[0] if pids else ''); res['ppp'] += list(pids)
             else: res['ppga'] += 1
         elif a_own > a_other:
             if team == us: res['shg'].append(pids[0] if pids else '')
