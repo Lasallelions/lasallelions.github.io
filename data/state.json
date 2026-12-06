@@ -100,6 +100,10 @@
   7106,
   7107,
   7108,
+  7109,
+  7110,
+  7112,
+  7113,
   7150,
   7193,
   7226
@@ -114,7 +118,8 @@
   7075,
   7087,
   7091,
-  7103
+  7103,
+  7113
  ],
  "id_index": {
   "940269": {
@@ -1299,7 +1304,7 @@
     "CIVICS DDO",
     "SPARTANS ST-LAURENT"
    ],
-   "final": false,
+   "final": true,
    "cat": "Junior CM"
   },
   "940207": {
@@ -1309,7 +1314,7 @@
     "LIONS LASALLE",
     "DEVILS M.R.O."
    ],
-   "final": false,
+   "final": true,
    "cat": "Junior CM"
   },
   "940208": {
@@ -1319,7 +1324,7 @@
     "BARONS PIERREFONDS",
     "PATRIOTES BEAUHARNOIS / STE-MARTINE"
    ],
-   "final": false,
+   "final": true,
    "cat": "Junior CM"
   },
   "940209": {
@@ -1339,7 +1344,7 @@
     "PANTHERS N.D.G.",
     "TIGERS LMHF"
    ],
-   "final": false,
+   "final": true,
    "cat": "Junior CM"
   },
   "940220": {
@@ -1465,7 +1470,8 @@
  },
  "unscanned_ids": [],
  "no_sheet_yet": {
-  "7050": "Phénix vs Chevaliers, 2 Nov: score in standings but no score sheet posted"
+  "7050": "Phénix vs Chevaliers, 2 Nov: score in standings but no score sheet posted",
+  "7111": "Etoiles Est Montreal vs Mustangs 1 Vaudreuil-Dorion, 2026-12-05: no final score sheet yet"
  },
  "corrections": [
   {
@@ -1485,5 +1491,5 @@
    "note": "Per Claudio: Quinn Somers added as an assist on Oustimenko's 1:10 (3rd) goal, and Oustimenko added as an assist on Somers' 9:28 (3rd) goal. Already applied to data/ files. Do not re-apply."
   }
  ],
- "last_update": "2026-12-04"
+ "last_update": "2026-12-06"
 }

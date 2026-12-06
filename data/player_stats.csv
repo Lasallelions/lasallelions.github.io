@@ -1,20 +1,21 @@
 num,name,pos,gp,g,a,pts,ppg,shg,gwg,fg,pim,ppgp,share,pt_streak,multi
-84,Giuliano Arcoraci,F,10,8,7,15,1,2,1,1,8,1.5,37.5,2,3
-29,Quinn Somers,F,10,3,6,9,0,0,0,0,14,0.9,22.5,0,3
-90,Antony Oustimenko,F,9,6,2,8,3,0,0,1,2,0.89,20.0,3,1
-36,Giacomo Mazzuca,F,10,2,5,7,1,0,1,0,0,0.7,17.5,0,2
-47,Noah Tyler Florio,D,10,2,5,7,0,0,0,0,10,0.7,17.5,0,1
-94,Santino Sciotto,F,10,3,3,6,1,0,0,0,4,0.6,15.0,0,2
-63,Jonathan Tomarelli,F,8,3,3,6,0,0,2,1,16,0.75,15.0,3,1
-35,Reno Cariglia,D,10,2,2,4,0,0,0,0,4,0.4,10.0,0,2
-49,Raphael Gravel,D,10,1,3,4,0,0,0,0,12,0.4,10.0,0,0
-28,Marco Falbo,F,9,1,3,4,0,0,0,0,4,0.44,10.0,1,1
-45,Stefano Lipari,D,8,0,4,4,0,0,0,0,2,0.5,10.0,0,0
-37,Lucas Neill,F,10,3,0,3,0,0,0,0,2,0.3,7.5,0,0
-51,Mathieu Cousineau,F,10,2,1,3,1,0,1,0,8,0.3,7.5,0,0
-55,Damiano Di Perna,F,9,2,1,3,1,0,0,0,8,0.33,7.5,0,0
-48,Domenico Struffolino,F,10,1,2,3,0,0,0,0,0,0.3,7.5,0,1
-86,Xavier Choueiri,D,10,0,3,3,0,0,0,0,0,0.3,7.5,0,1
-23,Massimo Di Santo,D,6,1,0,1,0,0,0,1,10,0.17,2.5,0,0
-JA,Dylan Lussier,(affiliate),1,0,1,1,0,0,0,0,4,1.0,2.5,1,0
-88,Phoenix Mariasine,D,1,0,0,0,0,0,0,0,0,0.0,0.0,0,0
+84,Giuliano Arcoraci,F,11,8,8,16,1,2,1,1,10,1.45,35.6,3,3
+90,Antony Oustimenko,F,10,9,4,13,5,0,1,2,2,1.3,28.9,4,2
+36,Giacomo Mazzuca,F,11,4,5,9,1,0,1,0,2,0.82,20.0,1,3
+29,Quinn Somers,F,11,3,6,9,0,0,0,0,14,0.82,20.0,0,3
+47,Noah Tyler Florio,D,11,2,6,8,0,0,0,0,12,0.73,17.8,1,1
+94,Santino Sciotto,F,10,3,3,6,1,0,0,0,4,0.6,13.3,0,2
+63,Jonathan Tomarelli,F,8,3,3,6,0,0,2,1,16,0.75,13.3,3,1
+51,Mathieu Cousineau,F,11,2,2,4,1,0,1,0,10,0.36,8.9,1,0
+35,Reno Cariglia,D,11,2,2,4,0,0,0,0,18,0.36,8.9,0,2
+49,Raphael Gravel,D,11,1,3,4,0,0,0,0,12,0.36,8.9,0,0
+28,Marco Falbo,F,10,1,3,4,0,0,0,0,4,0.4,8.9,0,1
+45,Stefano Lipari,D,9,0,4,4,0,0,0,0,2,0.44,8.9,0,0
+37,Lucas Neill,F,11,3,0,3,0,0,0,0,2,0.27,6.7,0,0
+55,Damiano Di Perna,F,9,2,1,3,1,0,0,0,8,0.33,6.7,0,0
+48,Domenico Struffolino,F,10,1,2,3,0,0,0,0,0,0.3,6.7,0,1
+86,Xavier Choueiri,D,10,0,3,3,0,0,0,0,0,0.3,6.7,0,1
+23,Massimo Di Santo,D,7,1,0,1,0,0,0,1,10,0.14,2.2,0,0
+JA,Dylan Lussier,(affiliate),1,0,1,1,0,0,0,0,4,1.0,2.2,1,0
+88,Phoenix Mariasine,D,2,0,0,0,0,0,0,0,0,0.0,0.0,0,0
+JA,Elio Mendolia,F,1,0,0,0,0,0,0,0,0,0.0,0.0,0,0

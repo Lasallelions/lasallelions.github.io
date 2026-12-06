@@ -122,6 +122,11 @@ def main():
     a = ap.parse_args()
     state = json.load(open(os.path.join(D, 'state.json'), encoding='utf-8'))
     games = json.load(open(a.games, encoding='utf-8'))
+    # Some final sheets show no score in the header: count the goals on the sheet instead.
+    for g in games:
+        if g.get('final') and g.get('goals') and len(g.get('scores') or []) < 2 and len(g.get('teams') or []) == 2:
+            g['scores'] = [str(sum(1 for x in g['goals'] if x[0] == t)) for t in g['teams']]
+            g['score_from_goals'] = True
     report = []
 
     # 1. id index
