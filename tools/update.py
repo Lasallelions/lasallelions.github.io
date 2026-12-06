@@ -69,8 +69,13 @@ def per_no(p):
     m = re.match(r'(\d+)', p or ''); return int(m.group(1)) if m else 4
 
 
+PER_START = [0, 900, 1800, 3000]  # league periods: 15, 15, then a 20-minute 3rd; overtime after that
+
+
 def secs(per, t):
-    mm, ss = t.split(':'); return (per_no(per) - 1) * 1200 + int(mm) * 60 + int(ss)
+    n = per_no(per); mm, ss = t.split(':')
+    start = PER_START[n - 1] if n <= len(PER_START) else PER_START[-1] + (n - len(PER_START)) * 300
+    return start + int(mm) * 60 + int(ss)
 
 
 def strength_analysis(g, us):
