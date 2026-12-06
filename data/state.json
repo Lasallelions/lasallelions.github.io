@@ -1489,6 +1489,10 @@
   {
    "game_no": 7091,
    "note": "Per Claudio: Quinn Somers added as an assist on Oustimenko's 1:10 (3rd) goal, and Oustimenko added as an assist on Somers' 9:28 (3rd) goal. Already applied to data/ files. Do not re-apply."
+  },
+  {
+   "game_no": 7113,
+   "note": "Per Claudio: the 11:01 (2nd) goal is Marco Falbo's (sheet: Oustimenko), assists Cousineau and Quinn Somers; Somers added as second assist on Oustimenko's 0:26 (1st) goal; Giacomo Mazzuca added as second assist on Oustimenko's 12:06 (2nd) goal. Applied by re-merging the corrected sheet (games.json holds the corrected goals). Already applied to data/ files. Do not re-apply."
   }
  ],
  "last_update": "2026-12-06"
