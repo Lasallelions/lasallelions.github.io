@@ -85,6 +85,70 @@
 .ll-sus td.l { white-space: normal; }
 .ll .dash-select { background-color: #ffffff; color: #111111; border-color: #d9cdb2; }
 .ll a { color: #111111; }
+.fx-hero { background: linear-gradient(120deg, #8e0b20 0%, var(--ll-red) 55%, #e2324d 100%); color: #fff; border-radius: var(--cds-radius); padding: var(--cds-pad-lg) var(--cds-pad-xl); display: flex; flex-direction: column; gap: var(--cds-gap-sm); }
+.fx-hero h2 { margin: 0; font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); letter-spacing: .01em; }
+.fx-hero p { margin: 0; font-size: var(--cds-font-size-body); opacity: .92; max-width: 70ch; }
+.fx-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.fx-chip { background: rgba(255,255,255,.16); border: 1px solid rgba(255,255,255,.35); border-radius: 999px; padding: 2px 10px; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.fx-podium { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: var(--cds-gap-md); }
+.fx-pod { position: relative; background: var(--ll-surface); border: 1px solid var(--ll-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); display: flex; gap: var(--cds-gap-md); align-items: center; cursor: pointer; box-shadow: 0 1px 2px rgba(80,50,10,.08); text-align: left; font: inherit; color: inherit; min-width: 0; }
+.fx-pod:hover { border-color: var(--ll-red); }
+.fx-pod-r { position: absolute; top: 8px; right: 10px; font-size: var(--cds-font-size-caption); font-weight: 700; letter-spacing: .05em; }
+.fx-pod-body { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.fx-pod-name { font-weight: var(--cds-font-weight-medium); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.fx-pod-fp { font-family: var(--font-anthropic-serif); font-size: var(--cds-font-size-title); line-height: 1.05; font-variant-numeric: tabular-nums; }
+.fx-pod-sub { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); font-variant-numeric: tabular-nums; }
+.fx-av { flex: none; width: 42px; height: 42px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; background: #111; color: #fff; font-weight: 700; font-size: 15px; font-variant-numeric: tabular-nums; box-shadow: inset 0 0 0 3px var(--ll-red); }
+.fx-av-sm { width: 28px; height: 28px; font-size: 11px; box-shadow: inset 0 0 0 2px var(--ll-red); }
+.fx-av-lg { width: 64px; height: 64px; font-size: 22px; box-shadow: inset 0 0 0 4px var(--ll-red); }
+.fx-m1 { color: #a07800; } .fx-m2 { color: #6d7177; } .fx-m3 { color: #9a5b2a; }
+.fx-bar { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); align-items: center; }
+.fx-seg { display: inline-flex; border: 1px solid var(--cds-border); border-radius: 999px; padding: 2px; background: #fff; }
+.fx-seg button { appearance: none; border: 0; background: none; font: inherit; font-size: var(--cds-font-size-caption); padding: 4px 12px; border-radius: 999px; cursor: pointer; color: var(--color-fg-muted); white-space: nowrap; }
+.fx-seg button[aria-pressed=true] { background: #111; color: #fff; font-weight: 600; }
+.fx-seg button:focus-visible { outline: 2px solid var(--ll-red); outline-offset: 1px; }
+.fx-table th.fx-s { cursor: pointer; user-select: none; }
+.fx-table th.fx-s:hover { color: var(--color-fg); }
+.fx-table th.fx-on { color: var(--ll-red); }
+.fx-table th.fx-on::after { content: ' ▼'; font-size: 9px; }
+.fx-table th.fx-on.fx-asc::after { content: ' ▲'; }
+.fx-table td.fx-on { background: color-mix(in srgb, var(--ll-red) 6%, transparent); font-weight: 600; }
+.fx-table tbody tr.fx-row { cursor: pointer; }
+.fx-table tbody tr.fx-row:hover td { background: color-mix(in srgb, var(--ll-red) 9%, var(--ll-surface)); }
+.fx-table tbody tr.fx-sel td { background: color-mix(in srgb, var(--ll-red) 14%, var(--ll-surface)); }
+.fx-pl { display: inline-flex; align-items: center; gap: 8px; }
+.fx-pl b { font-weight: var(--cds-font-weight-medium); }
+.fx-pl small { color: var(--color-fg-muted); font-size: 11px; }
+.fx-rk { font-weight: 700; }
+.fx-badge { display: inline-block; font-size: 10px; font-weight: 700; letter-spacing: .04em; border-radius: 4px; padding: 1px 5px; margin-left: 4px; vertical-align: 1px; }
+.fx-hot { background: #ffe1d6; color: #b3261e; } .fx-cold { background: #dcecff; color: #1d5fa8; }
+.fx-fp { font-weight: 700; }
+.fx-card { background: var(--ll-surface); border: 1px solid var(--ll-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); display: flex; flex-direction: column; gap: var(--cds-gap-md); box-shadow: 0 1px 2px rgba(80,50,10,.08); min-width: 0; }
+.fx-ph { display: flex; gap: var(--cds-gap-md); align-items: center; flex-wrap: wrap; }
+.fx-ph-name { display: flex; flex-direction: column; gap: 2px; flex: 1; min-width: 160px; }
+.fx-ph-name b { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); line-height: 1.1; }
+.fx-ph-name span { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+.fx-boxes { display: grid; grid-template-columns: repeat(auto-fit, minmax(84px, 1fr)); gap: 6px; }
+.fx-box { border: 1px solid var(--color-border-line); border-radius: 6px; padding: 6px 8px; text-align: center; }
+.fx-box b { display: block; font-size: var(--cds-font-size-heading); font-variant-numeric: tabular-nums; }
+.fx-box span { font-size: 10px; letter-spacing: .06em; color: var(--color-fg-muted); text-transform: uppercase; }
+.fx-log th { text-transform: uppercase; letter-spacing: .04em; font-size: 11px; }
+.fx-log tr.fx-month td { background: #f3ecdc; font-weight: 600; text-align: left; font-size: var(--cds-font-size-caption); letter-spacing: .05em; text-transform: uppercase; }
+.fx-log tr.fx-sum td { background: #faf6ec; font-weight: 600; }
+.fx-log tr.fx-tot td { background: #111; color: #fff; font-weight: 600; border-bottom-color: #111; }
+.fx-log tr.fx-avg td { background: #2b2b2b; color: #fff; }
+.fx-res-w { color: var(--color-ok); font-weight: 700; } .fx-res-l { color: var(--color-bad); font-weight: 700; }
+.fx-heat { display: inline-block; min-width: 3.2em; text-align: center; border-radius: 4px; padding: 1px 6px; font-weight: 700; }
+.fx-nav { display: inline-flex; gap: 4px; }
+.fx-nav button { appearance: none; border: 1px solid var(--cds-border); background: #fff; border-radius: 6px; width: 30px; height: 30px; cursor: pointer; font: inherit; }
+.fx-scoring summary { font-size: var(--cds-font-size-body); }
+@media (max-width: 600px) {
+  .fx-table .fx-av-sm { display: none; }
+  .fx-table th, .fx-table td { padding-left: 5px; padding-right: 5px; }
+  .fx-table th:nth-child(2), .fx-table td:nth-child(2) { position: sticky; left: 0; z-index: 1; background: var(--ll-cream); box-shadow: 1px 0 0 var(--color-border-line); }
+  .fx-table tbody tr.fx-sel td:nth-child(2) { background: color-mix(in srgb, var(--ll-red) 14%, var(--ll-cream)); }
+  .fx-log th:nth-child(1), .fx-log td:nth-child(1) { position: sticky; left: 0; background: var(--ll-surface); }
+}
 </style>
 
 <div class="ll">
@@ -357,78 +421,56 @@
   </section>
 
   <section class="ll-page" id="fantasy" hidden>
-  <p class="ll-take" id="fantasy-take"><b data-draw="fan-top-name" data-source="fantasy" data-field="name" data-row="0">—</b> leads the Lions in fantasy points with <b data-draw="fan-top-fp" data-source="fantasy" data-field="fp" data-row="0">—</b>, or <b data-draw="fan-top-avg" data-source="fantasy" data-field="fp_gp" data-row="0">—</b> a game, scored with Yahoo's default points-league values.</p>
-
-  <section class="ll-tiles" id="fan-kpis" aria-label="Fantasy leaders">
-    <div class="ll-tile" id="fan-kpi-total">
-      <div class="ll-tile-label">Most fantasy points</div>
-      <div class="ll-tile-value" data-draw="fan-k-fp" data-source="fantasy" data-field="fp" data-row="0">—</div>
-      <div class="ll-tile-sub" data-draw="fan-k-fp-name" data-source="fantasy" data-field="name" data-row="0">—</div>
-    </div>
-    <div class="ll-tile" id="fan-kpi-avg">
-      <div class="ll-tile-label">Best average (3+ games)</div>
-      <div class="ll-tile-value" data-draw="fan-k-avg" data-source="fan_best" data-field="avg" data-row="0">—</div>
-      <div class="ll-tile-sub" data-draw="fan-k-avg-name" data-source="fan_best" data-field="avg_name" data-row="0">—</div>
-    </div>
-    <div class="ll-tile" id="fan-kpi-hot">
-      <div class="ll-tile-label">Hottest, last 3 games</div>
-      <div class="ll-tile-value" data-draw="fan-k-hot" data-source="fan_best" data-field="hot" data-row="0">—</div>
-      <div class="ll-tile-sub"><span data-draw="fan-k-hot-name" data-source="fan_best" data-field="hot_name" data-row="0">—</span> · per game</div>
-    </div>
-    <div class="ll-tile" id="fan-kpi-game">
-      <div class="ll-tile-label">Best single game</div>
-      <div class="ll-tile-value" data-draw="fan-k-game" data-source="fan_best" data-field="game_fp" data-row="0">—</div>
-      <div class="ll-tile-sub" data-draw="fan-k-game-name" data-source="fan_best" data-field="game_label" data-row="0">—</div>
-    </div>
+  <section class="fx-hero" id="fx-hero">
+    <h2>Lions Fantasy Hockey</h2>
+    <p><b data-draw="fx-top-name" data-source="fantasy" data-field="name" data-row="0">—</b> leads the Lions with <b data-draw="fx-top-fp" data-source="fantasy" data-field="fp" data-row="0">—</b> points. Click a column to sort, use the buttons to switch between totals and per-game averages, and click any player for his game log.</p>
+    <div class="fx-chips" aria-label="Scoring"><span class="fx-chip">G 6</span><span class="fx-chip">A 4</span><span class="fx-chip">PPP 2</span><span class="fx-chip">W 5</span><span class="fx-chip">GA −3</span><span class="fx-chip">SO 5</span><span class="fx-chip">Yahoo points league</span></div>
   </section>
 
-  <section class="ll-sec" id="fan-season">
-    <div class="ll-row">
-      <h2>Season fantasy points</h2>
-      <div class="ll-ctrls">
-        <label class="ll-sort">Sort by <select class="dash-select" id="fan-sort" aria-label="Sort by"><option value="fp">Total points</option><option value="fp_gp">Points per game</option><option value="last3_gp">Last 3 games</option><option value="best">Best game</option></select></label>
+  <section class="ll-sec" id="fx-leaders">
+    <h2>Top of the board</h2>
+    <div class="fx-podium" data-draw="fx-podium" data-source="fantasy"></div>
+  </section>
+
+  <section class="ll-sec" id="fx-players">
+    <div class="ll-row"><h2>Player rankings</h2></div>
+    <div class="fx-bar" id="fx-filters">
+      <div class="fx-seg" role="group" aria-label="Totals or averages" data-fx="view"><button type="button" data-v="tot">Totals</button><button type="button" data-v="avg">Averages</button></div>
+      <div class="fx-seg" role="group" aria-label="Time range" data-fx="range"><button type="button" data-v="season">Season</button><button type="button" data-v="l5">Last 5</button><button type="button" data-v="l3">Last 3</button></div>
+      <div class="fx-seg" role="group" aria-label="Position" data-fx="pos"><button type="button" data-v="sk">Skaters</button><button type="button" data-v="F">F</button><button type="button" data-v="D">D</button><button type="button" data-v="G">Goalies</button></div>
+    </div>
+    <div class="ll-scroll">
+      <table class="ll-table fx-table" id="fx-table" data-source="fan_ranges" data-row-key="name">
+        <thead data-draw="fx-head"></thead>
+        <tbody data-draw="fx-rows"></tbody>
+      </table>
+    </div>
+    <p class="ll-note" data-draw="fx-note">—</p>
+  </section>
+
+  <section class="ll-sec" id="fx-gamelog">
+    <div class="fx-card">
+      <div class="fx-ph" data-draw="fx-player-head" data-source="fantasy"></div>
+      <div class="fx-boxes" data-draw="fx-player-boxes" data-source="fantasy"></div>
+      <div class="ll-chart" id="fx-chart" data-draw="fx-chart" data-source="fgames" style="min-height: 200px"></div>
+      <div class="ll-scroll">
+        <table class="ll-table fx-log" id="fx-log-table" data-source="fgames" data-row-key="game_no">
+          <thead data-draw="fx-log-head"></thead>
+          <tbody data-draw="fx-log-rows"></tbody>
+        </table>
       </div>
     </div>
-    <div class="ll-scroll">
-      <table class="ll-table" id="fan-table" data-source="fantasy" data-row-key="name">
-        <thead><tr><th data-field="rank">#</th><th class="l" data-field="name">Player</th><th data-field="pos">Pos</th><th data-field="gp">GP</th><th data-field="g">G</th><th data-field="a">A</th><th data-field="ppp">PPP</th><th data-field="fp">FPTS</th><th data-field="fp_gp">FPTS/GP</th><th data-field="last3_gp">Last 3/GP</th><th data-field="best">Best</th></tr></thead>
-        <tbody data-draw="fan-rows"></tbody>
-      </table>
-    </div>
-    <p class="ll-note">FPTS = 6 per goal + 4 per assist + 2 per power-play point. # ranks by total points. Last 3/GP is the average over the player's last three games played. Click a player to see his game log below.</p>
   </section>
 
-  <section class="ll-sec" id="fan-log">
-    <div class="ll-row">
-      <h2>Game log</h2>
-      <div class="ll-ctrls">
-        <label class="ll-sort">Player <select class="dash-select" id="fan-player" data-draw="fan-player" aria-label="Player" data-source="fantasy"></select></label>
-      </div>
-    </div>
-    <div class="ll-chart" id="fan-chart" data-draw="fan-chart" data-source="fgames"></div>
-    <div class="ll-scroll">
-      <table class="ll-table" id="fan-log-table" data-source="fgames" data-row-key="game_no">
-        <thead><tr><th class="l" data-field="date">Date</th><th class="l" data-field="opponent">Opponent</th><th data-field="result">Result</th><th class="l">Line</th><th data-field="fp">FPTS</th><th>Season avg</th></tr></thead>
-        <tbody data-draw="fan-log-rows"></tbody>
-      </table>
-    </div>
-  </section>
-
-  <section class="ll-sec" id="fan-goalies">
-    <h2>Goalies</h2>
-    <div class="ll-scroll">
-      <table class="ll-table" id="fan-goalie-table" data-source="fantasy" data-row-key="name">
-        <thead><tr><th class="l" data-field="name">Goalie</th><th data-field="gp">Decisions</th><th data-field="w">W</th><th data-field="ga">GA</th><th data-field="so">SO</th><th data-field="fp">FPTS</th><th data-field="fp_gp">FPTS/GP</th></tr></thead>
-        <tbody data-draw="fan-goalie-rows"></tbody>
-      </table>
-    </div>
-    <p class="ll-note">Goalie FPTS = 5 per win − 3 per goal against + 5 per shutout. In Yahoo, saves (0.6 each) usually make up most of a goalie's points, but the league's score sheets don't record shots, so they can't be counted. Goalie totals here run well below what Yahoo would give them and aren't comparable with skaters.</p>
-  </section>
-
-  <section class="ll-sec" id="fan-scoring">
-    <h2>Scoring</h2>
-    <p class="ll-note">Yahoo's default Head-to-Head Points league values. Skaters: goal 6, assist 4, power-play point 2 (plus/minus 2, shot on goal 0.9 and block 1 aren't on the league's score sheets, so they're left out). Goalies: win 5, goal against −3, shutout 5 (saves 0.6 left out). Power-play points are a goal or assist on a power-play goal, worked out from the penalty times on the sheets, like the PPG column on the Stats tab. Team corrections to the sheets (games 7075, 7091 and 7113) are included.</p>
-  </section>
+  <details class="fx-scoring" id="fx-scoring">
+    <summary>Scoring settings</summary>
+    <ul>
+      <li>Yahoo's default Head-to-Head Points league values. Skaters: goal 6, assist 4, power-play point 2. Goalies: win 5, goal against −3, shutout 5.</li>
+      <li>Yahoo also scores plus/minus (2), shots on goal (0.9), blocks (1) and goalie saves (0.6), but the league's score sheets don't record them, so they're left out. Goalies lose the most from this, because saves are usually most of a goalie's points, so goalie totals run low and aren't comparable with skaters.</li>
+      <li>A power-play point is a goal or assist on a power-play goal, worked out from the penalty times on the sheets, like the PPG column on the Stats tab. PIM is shown for reference and isn't scored.</li>
+      <li>Team corrections to the sheets (games 7075, 7091 and 7113) are included. HOT means a player's last-3-game average is well above his season average; COLD means well below.</li>
+    </ul>
+  </details>
   </section>
 
   <details id="notes">
@@ -821,98 +863,189 @@ dash.draw('sp-pk-chart', (el) => spBars(el, 'pk_pct', 'Penalty kill percentage')
 </script>
 
 <script>
-// Fantasy tab (Yahoo default points)
-window.LLfan = window.LLfan || { sort: 'fp', player: '' };
-const fillRows = (tb, rows, cells, key, cls) => {
-  d3.select(tb).selectAll('tr').data(rows, key).join('tr').attr('data-key', key).attr('class', cls || null)
-    .selectAll('td').data((r) => cells.map((c) => [c, r])).join('td')
-    .attr('class', ([c]) => c.l ? 'l' : null)
-    .each(function ([c, r]) { const v = c.f(r); if (v instanceof Node) this.replaceChildren(v); else this.textContent = v; });
-};
-const f1 = (v) => (v === '' || v === null || v === undefined) ? '—' : (+v).toFixed(1);
-const pillF = (res) => { const s = document.createElement('span'); s.className = 'll-pill ' + (res === 'W' ? 'll-pill-w' : 'll-pill-l'); s.textContent = res; return s; };
-const line = (r) => r.pos === 'G' ? `${+r.w ? 'W' : 'L'}, ${r.ga} GA${+r.so ? ', SO' : ''}` : ([[r.g, 'G'], [r.a, 'A'], [r.ppp, 'PPP']].filter(([v]) => +v).map(([v, k]) => v + ' ' + k).join(', ') || 'no points');
+// Fantasy tab (Yahoo default points): sortable rankings, filters, ESPN-style game logs
+window.LLfx = window.LLfx || { view: 'tot', range: 'season', pos: 'sk', sort: 'fp', asc: false, player: '' };
+const FX_ABBR = { 'BARONS PIERREFONDS': 'PIE', 'BRAVES DU NORD': 'BDN', 'BRAVES VALLEYFIELD': 'VAL', 'CHEVALIERS HMRPP': 'HMR', 'CIVICS DDO': 'DDO', 'COUGARS ST-LEONARD': 'STL', 'DEVILS M.R.O.': 'MRO',
+  'ETOILES EST MONTREAL': 'ETO', 'ÉLITES EST MONTRÉAL': 'ELI', 'HAWKS HRS': 'HRS', 'MUSTANGS 1 VAUDREUIL-DORION': 'VD1', 'MUSTANGS 2 VAUDREUIL-DORION': 'VD2', 'PANTHERS N.D.G.': 'NDG',
+  'PATRIOTES BEAUHARNOIS / STE-MARTINE': 'BSM', 'PHÉNIX JSH MONTRÉAL-CENTRE': 'PHX', 'ROYALS WEST-ISLAND': 'WIR', 'SPARTANS ST-LAURENT': 'SPA', 'TIGERS LMHF': 'TIG' };
+const fxAbbr = (t) => FX_ABBR[t] || (t || '').slice(0, 3);
+const fxF1 = (v) => (v === '' || v === null || v === undefined || isNaN(+v)) ? '—' : (+v).toFixed(1);
+const fxPos = (p) => p === '(affiliate)' ? 'JA' : p;
+const fxNum = (n) => /^\d+$/.test(n || '') ? n : '·';
+const fxEl = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; };
+const fxAv = (r, size) => fxEl('span', 'fx-av' + (size ? ' fx-av-' + size : ''), fxNum(r.num));
+const fxTrend = (season, last3, gp) => gp >= 4 && last3 >= Math.max(6, season * 1.3) ? 'hot' : (gp >= 4 && season >= 3 && last3 <= season * 0.5 ? 'cold' : '');
+const fxBadge = (t) => t ? fxEl('span', 'fx-badge fx-' + t, t === 'hot' ? '🔥 HOT' : '❄ COLD') : null;
+const fxHeat = (fp, max) => { const v = +fp; const s = fxEl('span', 'fx-heat', fxF1(v)); if (v > 0) { const k = Math.min(1, v / Math.max(12, max)); s.style.background = `color-mix(in srgb, #1b9e4b ${Math.round(12 + 70 * k)}%, #ffffff)`; s.style.color = k > 0.55 ? '#fff' : '#0d3b1c'; } else if (v < 0) { s.style.background = '#fbe3e1'; s.style.color = '#8a1c14'; } else { s.style.color = 'var(--color-fg-muted)'; } return s; };
 
-dash.calc('fan_best', {
-  title: 'Fantasy leaders',
-  description: 'Best average over 3+ games, best last-3 average and best single game among Lions skaters.',
-  inputs: ['fantasy', 'fgames'],
-  fn: (fantasy, fgames) => {
-    const sk = fantasy.filter((r) => r.pos !== 'G');
-    const avg = sk.filter((r) => +r.gp >= 3).sort((a, b) => +b.fp_gp - +a.fp_gp)[0];
-    const hot = sk.filter((r) => +r.gp >= 3).sort((a, b) => +b.last3_gp - +a.last3_gp)[0];
-    const g = fgames.filter((r) => r.pos !== 'G').sort((a, b) => (+b.fp - +a.fp) || d3.descending(a.date, b.date))[0];
-    return [{ avg_name: avg ? avg.name : '', avg: avg ? +avg.fp_gp : null, hot_name: hot ? hot.name : '', hot: hot ? +hot.last3_gp : null,
-      game_fp: g ? +g.fp : null, game_label: g ? `${g.name}, ${d3.utcFormat('%b %-d')(d3.utcParse('%Y-%m-%d')(g.date))} ${g.ha === 'vs' ? 'vs' : 'at'} ${LL.title(g.opponent)}` : '' }];
+dash.calc('fan_ranges', {
+  title: 'Fantasy points by time range',
+  description: 'Each Lions player\'s totals over the season, his last 5 and his last 3 games played, scored with Yahoo default points.',
+  inputs: ['fgames'],
+  fn: (fgames) => {
+    const by = d3.group(fgames, (r) => r.name), out = [];
+    for (const [name, gs0] of by) {
+      const gs = gs0.slice().sort((a, b) => d3.ascending(a.date, b.date));
+      const season = d3.sum(gs, (r) => +r.fp) / gs.length, l3 = gs.slice(-3);
+      const trend = fxTrend(season, d3.sum(l3, (r) => +r.fp) / l3.length, gs.length);
+      for (const [range, n] of [['season', gs.length], ['l5', 5], ['l3', 3]]) {
+        const s = gs.slice(-n), last = gs[gs.length - 1], g = s.length;
+        const sum = (k) => d3.sum(s, (r) => +r[k] || 0);
+        out.push({ name, num: last.num, pos: last.pos, range, trend, gp: g, g: sum('g'), a: sum('a'), pts: sum('g') + sum('a'), ppp: sum('ppp'), pim: sum('pim'),
+          w: sum('w'), l: last.pos === 'G' ? g - sum('w') : 0, ga: sum('ga'), so: sum('so'), fp: Math.round(sum('fp') * 10) / 10, fp_gp: Math.round(sum('fp') / g * 10) / 10 });
+      }
+    }
+    return out;
   }
 });
-const fv = (name, field, fmt) => dash.draw(name, (el) => { const F = LL.ok('fantasy'); const r = F && F.find((x) => x.pos !== 'G'); LL.setText(el, r ? (fmt ? fmt(r[field]) : r[field]) : null); });
-fv('fan-top-name', 'name'); fv('fan-top-fp', 'fp', f1); fv('fan-top-avg', 'fp_gp', f1); fv('fan-k-fp', 'fp', f1); fv('fan-k-fp-name', 'name');
-const bv = (name, field, fmt) => dash.draw(name, (el) => { const B = LL.ok('fan_best'); LL.setText(el, B && B[0] && B[0][field] !== null ? (fmt ? fmt(B[0][field]) : B[0][field]) : null); });
-bv('fan-k-avg', 'avg', f1); bv('fan-k-avg-name', 'avg_name'); bv('fan-k-hot', 'hot', f1); bv('fan-k-hot-name', 'hot_name'); bv('fan-k-game', 'game_fp', f1); bv('fan-k-game-name', 'game_label');
 
-dash.draw('fan-rows', (tb) => {
-  const F = LL.ok('fantasy'); if (!F) { tb.replaceChildren(); return; }
-  const k = window.LLfan.sort;
-  const rows = F.filter((r) => r.pos !== 'G').sort((a, b) => (+b[k] - +a[k]) || (+b.fp - +a.fp) || d3.ascending(a.name, b.name));
-  fillRows(tb, rows, [
-    { f: (r) => r.rank }, { f: (r) => { const b = document.createElement('button'); b.type = 'button'; b.className = 'll-link'; b.textContent = r.name; b.onclick = () => { window.LLfan.player = r.name; dash.draw('fan-player'); dash.draw('fan-chart'); dash.draw('fan-log-rows'); const s = document.getElementById('fan-log'); if (s) s.scrollIntoView({ block: 'start', behavior: 'smooth' }); }; return b; }, l: true },
-    { f: (r) => r.pos === '(affiliate)' ? 'JA' : r.pos }, { f: (r) => r.gp }, { f: (r) => r.g }, { f: (r) => r.a }, { f: (r) => r.ppp },
-    { f: (r) => f1(r.fp) }, { f: (r) => f1(r.fp_gp) }, { f: (r) => f1(r.last3_gp) }, { f: (r) => f1(r.best) }
-  ], (r) => r.name);
-});
-document.querySelectorAll('#fan-sort').forEach((sel) => sel.addEventListener('change', () => { window.LLfan.sort = sel.value; dash.draw('fan-rows'); }));
+dash.draw('fx-top-name', (el) => { const F = LL.ok('fantasy'); const r = F && F.find((x) => x.pos !== 'G'); LL.setText(el, r ? r.name : null); });
+dash.draw('fx-top-fp', (el) => { const F = LL.ok('fantasy'); const r = F && F.find((x) => x.pos !== 'G'); LL.setText(el, r ? fxF1(r.fp) : null); });
 
-dash.draw('fan-goalie-rows', (tb) => {
-  const F = LL.ok('fantasy'); if (!F) { tb.replaceChildren(); return; }
-  fillRows(tb, F.filter((r) => r.pos === 'G'), [
-    { f: (r) => r.name, l: true }, { f: (r) => r.gp }, { f: (r) => r.w }, { f: (r) => r.ga }, { f: (r) => r.so }, { f: (r) => f1(r.fp) }, { f: (r) => f1(r.fp_gp) }
-  ], (r) => r.name);
+const fxPick = (name) => { window.LLfx.player = name; ['fx-rows', 'fx-player-head', 'fx-player-boxes', 'fx-chart', 'fx-log-head', 'fx-log-rows'].forEach((d) => dash.draw(d)); const s = document.getElementById('fx-gamelog'); if (s) s.scrollIntoView({ block: 'start', behavior: 'smooth' }); };
+
+dash.draw('fx-podium', (box) => {
+  const F = LL.ok('fantasy'); if (!F) { box.replaceChildren(); return; }
+  const top = F.filter((r) => r.pos !== 'G').slice(0, 3);
+  box.replaceChildren(...top.map((r, i) => {
+    const b = fxEl('button', 'fx-pod'); b.type = 'button'; b.onclick = () => fxPick(r.name);
+    b.append(fxEl('span', 'fx-pod-r fx-m' + (i + 1), ['1ST', '2ND', '3RD'][i]), fxAv(r));
+    const body = fxEl('span', 'fx-pod-body');
+    const fp = fxEl('span', 'fx-pod-fp', fxF1(r.fp)); fp.dataset.source = 'fantasy'; fp.dataset.field = 'fp'; fp.dataset.where = 'name=' + encodeURIComponent(r.name);
+    body.append(fxEl('span', 'fx-pod-name', r.name), fp, fxEl('span', 'fx-pod-sub', `${fxF1(r.fp_gp)} per game · ${r.g} G, ${r.a} A, ${r.ppp} PPP`));
+    b.append(body); return b;
+  }));
 });
 
-const fanPlayer = () => { const F = LL.ok('fantasy') || []; const p = window.LLfan.player; return F.some((r) => r.name === p) ? p : (F.find((r) => r.pos !== 'G') || {}).name; };
-dash.draw('fan-player', (sel) => {
-  const F = LL.ok('fantasy') || [];
-  const sk = F.filter((r) => r.pos !== 'G').slice().sort((a, b) => d3.ascending(a.name, b.name)), go = F.filter((r) => r.pos === 'G');
-  const opt = (r) => new Option(`${r.name} (${f1(r.fp)})`, r.name);
-  const gs = document.createElement('optgroup'); gs.label = 'Skaters'; gs.append(...sk.map(opt));
-  const gg = document.createElement('optgroup'); gg.label = 'Goalies'; gg.append(...go.map(opt));
-  sel.replaceChildren(gs, gg);
-  sel.value = fanPlayer() || '';
-  sel.onchange = () => { window.LLfan.player = sel.value; dash.draw('fan-chart'); dash.draw('fan-log-rows'); };
+// segmented filter buttons
+const fxSyncSeg = () => document.querySelectorAll('#fx-filters [data-fx]').forEach((g) => g.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(window.LLfx[g.dataset.fx] === b.dataset.v))));
+document.querySelectorAll('#fx-filters [data-fx]').forEach((g) => g.querySelectorAll('button').forEach((b) => b.addEventListener('click', () => {
+  const k = g.dataset.fx; window.LLfx[k] = b.dataset.v;
+  if (k === 'pos') { const goalie = b.dataset.v === 'G'; if (goalie && ['g', 'a', 'pts', 'ppp', 'pim'].includes(window.LLfx.sort)) window.LLfx.sort = 'fp'; if (!goalie && ['w', 'l', 'ga', 'so'].includes(window.LLfx.sort)) window.LLfx.sort = 'fp'; }
+  fxSyncSeg(); ['fx-head', 'fx-rows', 'fx-note'].forEach((d) => dash.draw(d));
+})));
+fxSyncSeg();
+
+const fxCols = () => {
+  const avg = window.LLfx.view === 'avg';
+  const per = (k, dp) => ({ k, f: (r) => avg ? (r.gp ? (r[k] / r.gp).toFixed(dp) : '—') : r[k], v: (r) => avg ? (r.gp ? r[k] / r.gp : 0) : r[k] });
+  const base = window.LLfx.pos === 'G'
+    ? [{ k: 'gp', h: 'GP', f: (r) => r.gp, v: (r) => r.gp }, { ...per('w', 2), h: 'W' }, { ...per('l', 2), h: 'L' }, { ...per('ga', 2), h: avg ? 'GAA' : 'GA' }, { ...per('so', 2), h: 'SO' }]
+    : [{ k: 'gp', h: 'GP', f: (r) => r.gp, v: (r) => r.gp }, { ...per('g', 2), h: 'G' }, { ...per('a', 2), h: 'A' }, { ...per('pts', 2), h: 'PTS' }, { ...per('ppp', 2), h: 'PPP' }, { ...per('pim', 1), h: 'PIM' }];
+  return base.concat(avg
+    ? [{ k: 'fp_gp', h: 'FPTS/G', f: (r) => fxF1(r.fp_gp), v: (r) => r.fp_gp, fp: true }, { k: 'fp', h: 'TOTAL', f: (r) => fxF1(r.fp), v: (r) => r.fp }]
+    : [{ k: 'fp', h: 'FPTS', f: (r) => fxF1(r.fp), v: (r) => r.fp, fp: true }, { k: 'fp_gp', h: 'AVG', f: (r) => fxF1(r.fp_gp), v: (r) => r.fp_gp }]);
+};
+const fxSortKey = () => { const S = window.LLfx; if (S.sort === 'fp' && S.view === 'avg') return 'fp_gp'; if (S.sort === 'fp_gp' && S.view === 'tot') return 'fp_gp'; return S.sort; };
+
+dash.draw('fx-head', (th) => {
+  const cols = fxCols(), key = fxSortKey(), tr = document.createElement('tr');
+  tr.append(fxEl('th', null, 'RK'), fxEl('th', 'l', 'PLAYER'));
+  cols.forEach((c) => { const h = fxEl('th', 'fx-s' + (c.k === key ? ' fx-on' + (window.LLfx.asc ? ' fx-asc' : '') : ''), c.h); h.dataset.field = c.k; h.title = 'Sort by ' + c.h; h.tabIndex = 0;
+    const go = () => { if (window.LLfx.sort === c.k || key === c.k) window.LLfx.asc = !window.LLfx.asc; else { window.LLfx.sort = c.k; window.LLfx.asc = false; } dash.draw('fx-head'); dash.draw('fx-rows'); };
+    h.onclick = go; h.onkeydown = (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(); } }; tr.append(h); });
+  th.replaceChildren(tr);
 });
-const fanGames = () => { const G = LL.ok('fgames'); const p = fanPlayer(); return G && p ? G.filter((r) => r.name === p).sort((a, b) => d3.ascending(a.date, b.date)) : null; };
-dash.draw('fan-log-rows', (tb) => {
-  const rows = fanGames(); if (!rows) { tb.replaceChildren(); return; }
-  let sum = 0; const avg = new Map(rows.map((r, i) => { sum += +r.fp; return [r.game_no, sum / (i + 1)]; }));
-  fillRows(tb, rows.slice().reverse(), [
-    { f: (r) => LL.fmtDate(LL.parseDate(r.date)), l: true }, { f: (r) => (r.ha === 'vs' ? 'vs ' : 'at ') + LL.title(r.opponent), l: true }, { f: (r) => pillF(r.result) },
-    { f: (r) => line(r), l: true }, { f: (r) => f1(r.fp) }, { f: (r) => avg.get(r.game_no).toFixed(1) }
-  ], (r) => r.game_no);
+
+dash.draw('fx-rows', (tb) => {
+  const R = LL.ok('fan_ranges'); if (!R) { tb.replaceChildren(); return; }
+  const S = window.LLfx, cols = fxCols(), key = fxSortKey(), col = cols.find((c) => c.k === key) || cols[cols.length - 2];
+  let rows = R.filter((r) => r.range === S.range);
+  rows = rows.filter((r) => S.pos === 'G' ? r.pos === 'G' : (r.pos !== 'G' && (S.pos === 'sk' || r.pos === S.pos)));
+  const fpk = S.view === 'avg' ? 'fp_gp' : 'fp';
+  const rank = new Map(rows.map((r) => [r.name, 1 + rows.filter((q) => q[fpk] > r[fpk]).length]));
+  rows.sort((a, b) => ((S.asc ? 1 : -1) * (col.v(a) - col.v(b))) || (b.fp - a.fp) || d3.ascending(a.name, b.name));
+  const sel = window.LLfx.player;
+  d3.select(tb).selectAll('tr').data(rows, (r) => r.name).join('tr').attr('data-key', (r) => r.name).attr('class', (r) => 'fx-row' + (r.name === sel ? ' fx-sel' : ''))
+    .on('click', (ev, r) => fxPick(r.name))
+    .each(function (r) {
+      const rk = rank.get(r.name), tdR = fxEl('td', 'fx-rk' + (rk <= 3 ? ' fx-m' + rk : ''), rk);
+      const pl = fxEl('span', 'fx-pl'); pl.append(fxAv(r, 'sm')); const nm = fxEl('span'); nm.append(fxEl('b', null, r.name), document.createTextNode(' '), fxEl('small', null, fxPos(r.pos)));
+      const bd = fxBadge(r.trend); if (bd) nm.append(bd); pl.append(nm);
+      const tdP = fxEl('td', 'l'); tdP.append(pl);
+      this.replaceChildren(tdR, tdP, ...cols.map((c) => fxEl('td', (c.k === key ? 'fx-on' : '') + (c.fp ? ' fx-fp' : ''), c.f(r))));
+    });
 });
-dash.draw('fan-chart', (el) => {
-  const rows = fanGames();
-  d3.select(el).selectAll('svg').remove();
-  if (!rows || !rows.length) return;
-  const W = Math.max(280, el.clientWidth || 600), H = 220, m = { top: 20, right: 8, bottom: 34, left: 32 };
-  const svg = d3.select(el).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', `Fantasy points per game for ${fanPlayer()}`);
+dash.draw('fx-note', (el) => {
+  const S = window.LLfx;
+  const rng = { season: 'the whole season', l5: 'each player\'s last 5 games played', l3: 'each player\'s last 3 games played' }[S.range];
+  el.textContent = `Showing ${S.view === 'avg' ? 'per-game averages' : 'totals'} over ${rng}. RK ranks by ${S.view === 'avg' ? 'fantasy points per game' : 'total fantasy points'}.` + (S.pos === 'G' ? ' Goalie points leave out saves, which the score sheets don\'t record.' : ' PIM isn\'t scored.');
+});
+
+// Player game log (ESPN style)
+const fxPlayer = () => { const F = LL.ok('fantasy') || []; const p = window.LLfx.player; return F.find((r) => r.name === p) || F.find((r) => r.pos !== 'G'); };
+const fxGames = () => { const G = LL.ok('fgames'), p = fxPlayer(); return G && p ? G.filter((r) => r.name === p.name).sort((a, b) => d3.ascending(a.date, b.date)) : null; };
+dash.draw('fx-player-head', (box) => {
+  const F = LL.ok('fantasy'), p = fxPlayer(); if (!F || !p) { box.replaceChildren(); return; }
+  const list = F.slice(), i = list.findIndex((r) => r.name === p.name);
+  const nm = fxEl('div', 'fx-ph-name'); nm.append(fxEl('b', null, p.name), fxEl('span', null, `${fxPos(p.pos) === 'G' ? 'Goalie' : fxPos(p.pos) === 'D' ? 'Defence' : fxPos(p.pos) === 'JA' ? 'Affiliate' : 'Forward'} · #${fxNum(p.num)} · Lions LaSalle · 2026-27 game log`));
+  const sel = fxEl('select', 'dash-select'); sel.setAttribute('aria-label', 'Player');
+  const gs = document.createElement('optgroup'); gs.label = 'Skaters'; gs.append(...list.filter((r) => r.pos !== 'G').map((r) => new Option(`${r.name} (${fxF1(r.fp)})`, r.name)));
+  const gg = document.createElement('optgroup'); gg.label = 'Goalies'; gg.append(...list.filter((r) => r.pos === 'G').map((r) => new Option(`${r.name} (${fxF1(r.fp)})`, r.name)));
+  sel.append(gs, gg); sel.value = p.name; sel.onchange = () => fxPick(sel.value);
+  const nav = fxEl('span', 'fx-nav');
+  const mk = (txt, d, lab) => { const b = fxEl('button', null, txt); b.type = 'button'; b.setAttribute('aria-label', lab); b.onclick = () => fxPick(list[(i + d + list.length) % list.length].name); return b; };
+  nav.append(mk('‹', -1, 'Previous player'), mk('›', 1, 'Next player'));
+  box.replaceChildren(fxAv(p, 'lg'), nm, nav, sel);
+});
+dash.draw('fx-player-boxes', (box) => {
+  const p = fxPlayer(), gs = fxGames(); if (!p || !gs) { box.replaceChildren(); return; }
+  const F = LL.ok('fantasy') || [], l3 = gs.slice(-3);
+  const items = [['FPTS', fxF1(p.fp), 'fp'], ['FPTS/G', fxF1(p.fp_gp), 'fp_gp'], ['Rank', p.rank ? LL.ordinal(+p.rank) : '—', 'rank'], ['Last 3/G', fxF1(p.last3_gp), 'last3_gp'], ['Best', fxF1(p.best), 'best']]
+    .concat(p.pos === 'G' ? [['W', p.w, 'w'], ['GA', p.ga, 'ga']] : [['G', p.g, 'g'], ['A', p.a, 'a'], ['PPP', p.ppp, 'ppp']]);
+  box.replaceChildren(...items.map(([k, v, f]) => { const d = fxEl('div', 'fx-box'); const b = fxEl('b', null, v); if (f !== 'rank' || p.rank) { b.dataset.source = 'fantasy'; b.dataset.field = f; b.dataset.where = 'name=' + encodeURIComponent(p.name); if (f === 'rank') b.textContent = LL.ordinal(+p.rank); } d.append(b, fxEl('span', null, k)); return d; }));
+  const tr = fxTrend(+p.fp_gp, d3.mean(l3, (r) => +r.fp), gs.length); const bd = fxBadge(tr); if (bd) { const d = fxEl('div', 'fx-box'); d.append(fxEl('b', null, tr === 'hot' ? '🔥' : '❄'), fxEl('span', null, tr === 'hot' ? 'Heating up' : 'Cooling off')); box.append(d); }
+});
+dash.draw('fx-chart', (el) => {
+  const rows = fxGames(); d3.select(el).selectAll('svg').remove(); if (!rows || !rows.length) return;
+  const W = Math.max(280, el.clientWidth || 600), H = 200, m = { top: 18, right: 8, bottom: 30, left: 30 };
+  const svg = d3.select(el).append('svg').attr('width', '100%').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img').attr('aria-label', 'Fantasy points per game for ' + fxPlayer().name);
   const x = d3.scaleBand().domain(rows.map((r) => r.game_no)).range([m.left, W - m.right]).padding(0.3);
-  const lo = Math.min(0, d3.min(rows, (r) => +r.fp)), hi = Math.max(1, d3.max(rows, (r) => +r.fp));
-  const y = d3.scaleLinear().domain([lo, hi]).nice().range([H - m.bottom, m.top]);
+  const y = d3.scaleLinear().domain([Math.min(0, d3.min(rows, (r) => +r.fp)), Math.max(1, d3.max(rows, (r) => +r.fp))]).nice().range([H - m.bottom, m.top]);
   svg.append('g').selectAll('line').data(y.ticks(4)).join('line').attr('x1', m.left).attr('x2', W - m.right).attr('y1', (d) => y(d)).attr('y2', (d) => y(d)).style('stroke', 'var(--cds-chart-grid)');
   svg.append('g').selectAll('text').data(y.ticks(4)).join('text').attr('x', m.left - 6).attr('y', (d) => y(d)).attr('dy', '0.32em').attr('text-anchor', 'end').text((d) => d);
-  const tip = LL.tip(el);
-  const avg = d3.mean(rows, (r) => +r.fp);
-  svg.append('g').selectAll('rect').data(rows).join('rect').attr('x', (r) => x(r.game_no)).attr('width', x.bandwidth())
-    .attr('y', (r) => y(Math.max(0, +r.fp))).attr('height', (r) => Math.max(+r.fp === 0 ? 1 : 0, Math.abs(y(+r.fp) - y(0)))).attr('rx', 2)
-    .style('fill', (r) => +r.fp < 0 ? 'var(--cds-chart-muted)' : 'var(--ll-red)')
-    .on('pointerenter pointermove', (ev, r) => { const [px, py] = d3.pointer(ev, el); LL.showTip(el, tip, [`${LL.fmtDate(LL.parseDate(r.date))} · ${r.ha === 'vs' ? 'vs' : 'at'} ${LL.title(r.opponent)}`, `${f1(r.fp)} FPTS · ${line(r)}`], px, py); })
+  const tip = LL.tip(el), avg = d3.mean(rows, (r) => +r.fp);
+  svg.append('g').selectAll('rect').data(rows).join('rect').attr('x', (r) => x(r.game_no)).attr('width', x.bandwidth()).attr('y', (r) => y(Math.max(0, +r.fp))).attr('height', (r) => Math.max(+r.fp === 0 ? 1 : 0, Math.abs(y(+r.fp) - y(0)))).attr('rx', 2)
+    .style('fill', (r) => +r.fp < 0 ? 'var(--cds-chart-muted)' : (+r.fp >= avg ? 'var(--ll-red)' : '#e58a98'))
+    .on('pointerenter pointermove', (ev, r) => { const [px, py] = d3.pointer(ev, el); LL.showTip(el, tip, [`${LL.fmtDate(LL.parseDate(r.date))} · ${r.ha === 'vs' ? 'vs' : '@'} ${LL.title(r.opponent)}`, `${fxF1(r.fp)} FPTS · ${r.result} ${r.score}`], px, py); })
     .on('pointerleave', () => { tip.hidden = true; });
   svg.append('g').selectAll('text').data(rows).join('text').attr('class', 'll-val').attr('x', (r) => x(r.game_no) + x.bandwidth() / 2).attr('y', (r) => +r.fp < 0 ? y(+r.fp) + 12 : y(+r.fp) - 5).attr('text-anchor', 'middle').text((r) => +r.fp % 1 ? (+r.fp).toFixed(1) : +r.fp);
   svg.append('line').attr('x1', m.left).attr('x2', W - m.right).attr('y1', y(0)).attr('y2', y(0)).style('stroke', 'var(--cds-chart-axis)');
-  svg.append('line').attr('x1', m.left).attr('x2', W - m.right).attr('y1', y(avg)).attr('y2', y(avg)).style('stroke', 'var(--color-fg-muted)').attr('stroke-dasharray', '4 3');
+  svg.append('line').attr('class', 'll-avg').attr('x1', m.left).attr('x2', W - m.right).attr('y1', y(avg)).attr('y2', y(avg));
   svg.append('text').attr('x', W - m.right).attr('y', y(avg) - 4).attr('text-anchor', 'end').text(`avg ${avg.toFixed(1)}`);
-  svg.append('g').selectAll('text').data(rows).join('text').attr('x', (r) => x(r.game_no) + x.bandwidth() / 2).attr('y', H - m.bottom + 15).attr('text-anchor', 'middle').text((r) => LL.fmtDate(LL.parseDate(r.date)));
+  const every = Math.ceil(30 / x.step());
+  svg.append('g').selectAll('text').data(rows.filter((r, i) => (rows.length - 1 - i) % every === 0)).join('text').attr('x', (r) => x(r.game_no) + x.bandwidth() / 2).attr('y', H - m.bottom + 15).attr('text-anchor', 'middle').text((r) => fxAbbr(r.opponent));
+});
+const fxLogCols = (goalie) => goalie
+  ? [['W', 'w'], ['GA', 'ga'], ['SO', 'so']]
+  : [['G', 'g'], ['A', 'a'], ['PTS', 'pts'], ['PPP', 'ppp'], ['PIM', 'pim']];
+dash.draw('fx-log-head', (th) => {
+  const p = fxPlayer(); if (!p) { th.replaceChildren(); return; }
+  const tr = document.createElement('tr');
+  tr.append(fxEl('th', 'l', 'Date'), fxEl('th', 'l', 'Opp'), fxEl('th', 'l', 'Result'), ...fxLogCols(p.pos === 'G').map(([h, k]) => { const e = fxEl('th', null, h); e.dataset.field = k; return e; }), fxEl('th', null, 'FPTS'));
+  th.replaceChildren(tr);
+});
+dash.draw('fx-log-rows', (tb) => {
+  const p = fxPlayer(), gs = fxGames(); if (!p || !gs) { tb.replaceChildren(); return; }
+  const goalie = p.pos === 'G', cols = fxLogCols(goalie), ncol = 4 + cols.length, max = d3.max(gs, (r) => +r.fp) || 0;
+  const val = (r, k) => k === 'pts' ? (+r.g + +r.a) : +r[k] || 0;
+  const sumRow = (label, rs, cls, avg) => { const tr = fxEl('tr', cls); const td = fxEl('td', 'l', label); td.colSpan = 3; tr.append(td, ...cols.map(([, k]) => fxEl('td', null, avg ? (d3.sum(rs, (r) => val(r, k)) / rs.length).toFixed(2) : d3.sum(rs, (r) => val(r, k)))), fxEl('td', 'fx-fp', fxF1(avg ? d3.mean(rs, (r) => +r.fp) : d3.sum(rs, (r) => +r.fp)))); return tr; };
+  const out = [];
+  const months = d3.groups(gs, (r) => r.date.slice(0, 7)).sort((a, b) => d3.descending(a[0], b[0]));
+  for (const [mo, rs] of months) {
+    const h = fxEl('tr', 'fx-month'); const td = fxEl('td', null, d3.utcFormat('%B %Y')(LL.parseDate(mo + '-01'))); td.colSpan = ncol; h.append(td); out.push(h);
+    for (const r of rs.slice().reverse()) {
+      const tr = fxEl('tr'); tr.dataset.key = r.game_no;
+      const res = fxEl('td', 'l'); res.append(fxEl('span', r.result === 'W' ? 'fx-res-w' : 'fx-res-l', r.result), document.createTextNode(' ' + r.score.replace('-', '–')));
+      const fp = fxEl('td'); fp.append(fxHeat(r.fp, max));
+      tr.append(fxEl('td', 'l', d3.utcFormat('%a %-m/%-d')(LL.parseDate(r.date))), fxEl('td', 'l', (r.ha === 'vs' ? 'vs ' : '@ ') + fxAbbr(r.opponent)), res,
+        ...cols.map(([, k]) => fxEl('td', val(r, k) ? null : 'z', goalie && k === 'w' ? (+r.w ? 'W' : 'L') : val(r, k))), fp);
+      tr.title = LL.title(r.opponent); out.push(tr);
+    }
+    out.push(sumRow(d3.utcFormat('%B')(LL.parseDate(mo + '-01')) + ' totals', rs, 'fx-sum'));
+  }
+  out.push(sumRow(`Season totals · ${gs.length} GP`, gs, 'fx-tot'), sumRow('Season averages', gs, 'fx-avg', true));
+  tb.replaceChildren(...out);
 });
 </script>
 

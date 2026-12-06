@@ -64,10 +64,11 @@ def compute():
         so = 1 if goalie and ga == 0 and r['goalie_result'] != 'L' else 0
         fp = PTS['g'] * g + PTS['a'] * a + PTS['ppp'] * p + PTS['w'] * w + PTS['ga'] * ga + PTS['so'] * so
         games.append({'name': r['name'], 'num': r['num'], 'pos': r['pos'], 'game_no': r['game_no'], 'date': r['date'], 'ha': r['ha'],
-                      'opponent': r['opponent'], 'result': res, 'g': g, 'a': a, 'ppp': p,
+                      'opponent': r['opponent'], 'result': res, 'score': '%s-%s' % (log[r['game_no']]['lions'], log[r['game_no']]['opp']),
+                      'g': g, 'a': a, 'ppp': p, 'pim': num(r['pim']),
                       'w': w if goalie else '', 'ga': ga if goalie else '', 'so': so if goalie else '', 'fp': r1(fp)})
     games.sort(key=lambda x: (x['date'], x['name']))
-    wr('fantasy_games.csv', games, ['name', 'num', 'pos', 'game_no', 'date', 'ha', 'opponent', 'result', 'g', 'a', 'ppp', 'w', 'ga', 'so', 'fp'])
+    wr('fantasy_games.csv', games, ['name', 'num', 'pos', 'game_no', 'date', 'ha', 'opponent', 'result', 'score', 'g', 'a', 'ppp', 'pim', 'w', 'ga', 'so', 'fp'])
     tot = []
     for name in sorted({x['name'] for x in games}):
         gs = [x for x in games if x['name'] == name]
