@@ -87,6 +87,7 @@
   7090,
   7091,
   7092,
+  7094,
   7095,
   7096,
   7097,
@@ -104,9 +105,32 @@
   7110,
   7112,
   7113,
+  7114,
+  7115,
+  7116,
+  7117,
+  7118,
+  7119,
+  7120,
+  7121,
+  7123,
+  7124,
+  7125,
+  7126,
+  7127,
+  7128,
+  7129,
+  7130,
+  7131,
+  7132,
+  7133,
+  7134,
+  7135,
   7150,
+  7153,
   7193,
-  7226
+  7226,
+  7227
  ],
  "lions_processed": [
   7001,
@@ -119,7 +143,8 @@
   7087,
   7091,
   7103,
-  7113
+  7113,
+  7130
  ],
  "id_index": {
   "940269": {
@@ -171,8 +196,11 @@
   "940225": {
    "no": 7094,
    "date": "2026-12-15",
-   "teams": [],
-   "final": false,
+   "teams": [
+    "BARONS PIERREFONDS",
+    "CIVICS DDO"
+   ],
+   "final": true,
    "cat": "Junior CM"
   },
   "940224": {
@@ -267,8 +295,11 @@
   "940092": {
    "no": 7227,
    "date": "2026-12-08",
-   "teams": [],
-   "final": false,
+   "teams": [
+    "HAWKS HRS",
+    "BARONS PIERREFONDS"
+   ],
+   "final": true,
    "cat": "Junior CM"
   },
   "940093": {
@@ -924,7 +955,7 @@
     "MUSTANGS 1 VAUDREUIL-DORION",
     "DEVILS M.R.O."
    ],
-   "final": false,
+   "final": true,
    "cat": "Junior CM"
   },
   "940168": {
@@ -1084,7 +1115,7 @@
     "MUSTANGS 2 VAUDREUIL-DORION",
     "ROYALS WEST-ISLAND"
    ],
-   "final": false,
+   "final": true,
    "cat": "Junior CM"
   },
   "940185": {
@@ -1094,7 +1125,7 @@
     "MUSTANGS 1 VAUDREUIL-DORION",
     "PANTHERS N.D.G."
    ],
-   "final": false,
+   "final": true,
    "cat": "Junior CM"
   },
   "940186": {
@@ -1104,7 +1135,7 @@
     "COUGARS ST-LEONARD",
     "BRAVES DU NORD"
    ],
-   "final": false,
+   "final": true,
    "cat": "Junior CM"
   },
   "940187": {
@@ -1114,7 +1145,7 @@
     "PHÉNIX JSH MONTRÉAL-CENTRE",
     "BRAVES VALLEYFIELD"
    ],
-   "final": false,
+   "final": true,
    "cat": "Junior CM"
   },
   "940188": {
@@ -1124,7 +1155,7 @@
     "ÉLITES EST MONTRÉAL",
     "ETOILES EST MONTREAL"
    ],
-   "final": false,
+   "final": true,
    "cat": "Junior CM"
   },
   "940189": {
@@ -1134,7 +1165,7 @@
     "DEVILS M.R.O.",
     "LIONS LASALLE"
    ],
-   "final": false,
+   "final": true,
    "cat": "Junior CM"
   },
   "940190": {
@@ -1144,7 +1175,7 @@
     "PANTHERS N.D.G.",
     "ÉLITES EST MONTRÉAL"
    ],
-   "final": false,
+   "final": true,
    "cat": "Junior CM"
   },
   "940191": {
@@ -1154,7 +1185,7 @@
     "ROYALS WEST-ISLAND",
     "HAWKS HRS"
    ],
-   "final": false,
+   "final": true,
    "cat": "Junior CM"
   },
   "940192": {
@@ -1164,7 +1195,7 @@
     "BRAVES DU NORD",
     "TIGERS LMHF"
    ],
-   "final": false,
+   "final": true,
    "cat": "Junior CM"
   },
   "940193": {
@@ -1174,7 +1205,7 @@
     "MUSTANGS 1 VAUDREUIL-DORION",
     "PATRIOTES BEAUHARNOIS / STE-MARTINE"
    ],
-   "final": false,
+   "final": true,
    "cat": "Junior CM"
   },
   "940194": {
@@ -1184,7 +1215,7 @@
     "BARONS PIERREFONDS",
     "PHÉNIX JSH MONTRÉAL-CENTRE"
    ],
-   "final": false,
+   "final": true,
    "cat": "Junior CM"
   },
   "940195": {
@@ -1194,7 +1225,7 @@
     "ETOILES EST MONTREAL",
     "SPARTANS ST-LAURENT"
    ],
-   "final": false,
+   "final": true,
    "cat": "Junior CM"
   },
   "940196": {
@@ -1204,7 +1235,7 @@
     "PANTHERS N.D.G.",
     "ROYALS WEST-ISLAND"
    ],
-   "final": false,
+   "final": true,
    "cat": "Junior CM"
   },
   "940197": {
@@ -1224,7 +1255,7 @@
     "PHÉNIX JSH MONTRÉAL-CENTRE",
     "BRAVES DU NORD"
    ],
-   "final": false,
+   "final": true,
    "cat": "Junior CM"
   },
   "940199": {
@@ -1234,7 +1265,7 @@
     "COUGARS ST-LEONARD",
     "ETOILES EST MONTREAL"
    ],
-   "final": false,
+   "final": true,
    "cat": "Junior CM"
   },
   "940200": {
@@ -1244,7 +1275,7 @@
     "TIGERS LMHF",
     "CHEVALIERS HMRPP"
    ],
-   "final": false,
+   "final": true,
    "cat": "Junior CM"
   },
   "940201": {
@@ -1254,7 +1285,7 @@
     "ÉLITES EST MONTRÉAL",
     "BRAVES VALLEYFIELD"
    ],
-   "final": false,
+   "final": true,
    "cat": "Junior CM"
   },
   "940202": {
@@ -1264,7 +1295,7 @@
     "PATRIOTES BEAUHARNOIS / STE-MARTINE",
     "HAWKS HRS"
    ],
-   "final": false,
+   "final": true,
    "cat": "Junior CM"
   },
   "940203": {
@@ -1274,7 +1305,7 @@
     "CHEVALIERS HMRPP",
     "ÉLITES EST MONTRÉAL"
    ],
-   "final": false,
+   "final": true,
    "cat": "Junior CM"
   },
   "940204": {
@@ -1284,7 +1315,7 @@
     "BRAVES VALLEYFIELD",
     "BARONS PIERREFONDS"
    ],
-   "final": false,
+   "final": true,
    "cat": "Junior CM"
   },
   "940205": {
@@ -1294,7 +1325,7 @@
     "ROYALS WEST-ISLAND",
     "TIGERS LMHF"
    ],
-   "final": false,
+   "final": true,
    "cat": "Junior CM"
   },
   "940206": {
@@ -1471,7 +1502,8 @@
  "unscanned_ids": [],
  "no_sheet_yet": {
   "7050": "Phénix vs Chevaliers, 2 Nov: score in standings but no score sheet posted",
-  "7111": "Etoiles Est Montreal vs Mustangs 1 Vaudreuil-Dorion, 2026-12-05: no final score sheet yet"
+  "7111": "Etoiles Est Montreal vs Mustangs 1 Vaudreuil-Dorion, 2026-12-05: no final score sheet yet",
+  "7122": "Civics Ddo vs Devils M.r.o., 2026-12-08: no final score sheet yet"
  },
  "corrections": [
   {
@@ -1495,5 +1527,5 @@
    "note": "Per Claudio: the 11:01 (2nd) goal is Marco Falbo's (sheet: Oustimenko), assists Cousineau and Quinn Somers; Somers added as second assist on Oustimenko's 0:26 (1st) goal; Giacomo Mazzuca added as second assist on Oustimenko's 12:06 (2nd) goal. PP 3/5 (Falbo 11:01, Oustimenko 12:06, Mazzuca 0:17 3rd). Applied by re-merging the corrected sheet (games.json holds the corrected goals). Already applied to data/ files. Do not re-apply."
   }
  ],
- "last_update": "2026-12-06"
+ "last_update": "2026-12-17"
 }
